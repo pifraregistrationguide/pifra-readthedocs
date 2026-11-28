@@ -1,0 +1,7 @@
+site_name: PIFRA Glossary
+site_description: Every term on a PIFRA salary slip, explained in plain language — DDO, BER, GP Fund, LPC, position code, vendor number and more.
+docs_dir: docs
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
